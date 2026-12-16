@@ -8,20 +8,26 @@ permalink: /blog/
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
 <title>Blog — Carl Capodice</title>
 <style>
   :root{
     --bg:#0d1117; --line:#232b36; --text:#dce3ea; --text-dim:#8b96a3;
-    --accent:#6fd08c; --accent-dim:#3f7a52;
+    --accent:#6fd08c; --accent-dim:#4f9a68;
     --mono:"IBM Plex Mono","SFMono-Regular",Consolas,Menlo,monospace;
     --sans:"IBM Plex Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   }
   *{box-sizing:border-box}
   body{margin:0; background:var(--bg); color:var(--text); font-family:var(--sans); line-height:1.6}
   .wrap{max-width:680px; margin:0 auto; padding:56px 24px 80px}
-  a{color:var(--accent)}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
   .back{font-family:var(--mono); font-size:13px; color:var(--text-dim); display:inline-block; margin-bottom:32px}
   h1{font-family:var(--mono); font-size:28px; margin:0 0 32px}
+  h1::before{content:"# "; color:var(--accent-dim)}
   .post{padding:20px 0; border-top:1px solid var(--line)}
   .post:first-child{border-top:none}
   .post a{font-size:17px; font-family:var(--mono)}
@@ -32,7 +38,7 @@ permalink: /blog/
 <body>
 <div class="wrap">
   <a class="back" href="/">&larr; back to home</a>
-  <h1># blog</h1>
+  <h1>blog</h1>
 
   {% if site.posts.size > 0 %}
     {% for post in site.posts %}

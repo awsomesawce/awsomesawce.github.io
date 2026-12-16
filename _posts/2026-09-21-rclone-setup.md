@@ -1,4 +1,7 @@
-# Setting Up a Private, Folder-Restricted Google Drive Remote with rclone (A Casual Developer's Survival Guide)
+---
+layout: post
+title: "Setting Up a Private, Folder-Restricted Google Drive Remote with rclone (A Casual Developer's Survival Guide)"
+---
 
 I spent an afternoon doing something that *should* have been simple: creating my own private Google Drive remote for rclone using custom OAuth credentials. It turned into a small adventure through Google Cloud Console's labyrinth, rclone's interactive config wizard, and a handful of cryptic errors that felt like boss fights.
 
